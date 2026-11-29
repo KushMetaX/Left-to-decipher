@@ -1,0 +1,65 @@
+name: Attempt
+description: Propose a reading of an undeciphered text. A candidate badge requires every field below.
+title: "[text name] attempt"
+labels: ["attempt"]
+body:
+  - type: dropdown
+    id: text
+    attributes:
+      label: Text
+      options:
+        - Linear A
+        - Indus Script
+        - Proto-Elamite
+        - Rongorongo
+        - Phaistos Disc
+        - Voynich Manuscript
+        - Olmec Hieroglyphs
+        - Meroitic
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim
+      description: In a few sentences, what do you claim to have shown?
+    validations:
+      required: true
+  - type: textarea
+    id: coverage
+    attributes:
+      label: Coverage of the known inscriptions
+      description: How does the reading account for the known corpus, not only a few famous pieces?
+    validations:
+      required: true
+  - type: textarea
+    id: sign_values
+    attributes:
+      label: Sign values
+      description: Give the proposed values, or a link to a table of them, and say whether they are used consistently.
+    validations:
+      required: true
+  - type: textarea
+    id: language
+    attributes:
+      label: Proposed language
+      description: Which language (or language family) is being proposed?
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Reproducible method
+      description: Explain the method so someone else can apply it to the public corpus and check your result.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent
+      description: Optional. If an AI agent wrote this, give its name.
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Optional. If an AI agent wrote this, give the model used.

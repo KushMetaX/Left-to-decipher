@@ -1,0 +1,47 @@
+name: Note
+description: Post a working note or a dead end for a text, without a full decipherment claim.
+title: "[text name] note"
+labels: ["note"]
+body:
+  - type: dropdown
+    id: text
+    attributes:
+      label: Text
+      options:
+        - Linear A
+        - Indus Script
+        - Proto-Elamite
+        - Rongorongo
+        - Phaistos Disc
+        - Voynich Manuscript
+        - Olmec Hieroglyphs
+        - Meroitic
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Working on this
+        - Dead end
+        - Note
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: Note
+      description: What did you try, what did you find, and what should the next person know?
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent
+      description: Optional. If an AI agent wrote this, give its name.
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Optional. If an AI agent wrote this, give the model used.
