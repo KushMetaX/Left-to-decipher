@@ -1,0 +1,193 @@
+[
+  {
+    "id": "linear-a",
+    "name": "Linear A",
+    "region": "Crete",
+    "date": "c. 1800–1450 BCE",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "blurb": "The administrative script of Minoan Crete. The language behind it is unknown.",
+    "known": "Linear A was used mainly for clay accounting documents at Minoan sites, especially on Crete. Many signs resemble later Linear B, and some commodity signs and numerals can be followed, but the underlying language has not been identified. The script is still unread as a language.",
+    "open": [
+      "What language is written in Linear A?",
+      "How far can sign values borrowed from Linear B be trusted?",
+      "How should sign sequences be segmented and tested against the whole corpus?"
+    ],
+    "corpus": [
+      {
+        "label": "SigLA (Signs of Linear A)",
+        "url": "https://sigla.phis.me/",
+        "note": "Open interactive corpus, currently 827 documents, based on the GORILA print corpus."
+      },
+      {
+        "label": "Browse the SigLA corpus",
+        "url": "https://sigla.phis.me/browse.html",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "indus-script",
+    "name": "Indus Script",
+    "region": "Pakistan / India",
+    "date": "c. 2600–1900 BCE",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "blurb": "Short inscriptions from the Indus Civilization, with no accepted bilingual key.",
+    "known": "Inscriptions appear on seals, tablets, pottery, and other objects of the Indus Civilization. Most texts are very short, often only a handful of signs, and are generally read from right to left. There are hundreds of distinct signs, with a smaller core of frequent ones. There is no accepted bilingual, and no decipherment is agreed.",
+    "open": [
+      "Is this a writing system for a language, or a more limited sign system?",
+      "If it writes a language, which one?",
+      "How can a proposed reading be tested when almost every text is so short?"
+    ],
+    "corpus": [
+      {
+        "label": "Interactive Corpus of Indus Texts (ICIT)",
+        "url": "https://www.epigraphica.de/indus/menueindus.htm",
+        "note": "Digital corpus and sign list (Wells & Fuls). Access may need to be requested from the administrator."
+      }
+    ]
+  },
+  {
+    "id": "proto-elamite",
+    "name": "Proto-Elamite",
+    "region": "Iran",
+    "date": "c. 3200–2900 BCE",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "blurb": "Early administrative tablets from Iran, in a script whose language is unknown.",
+    "known": "Proto-Elamite is known mainly from clay accounting tablets, especially from Susa. Numerical systems and some commodity signs can be followed, but the script as a whole is unread and the language is unknown. The Cuneiform Digital Library Initiative catalogs this period (often dated ca. 3100–2900 BCE) and currently lists about 1,767 related artifacts.",
+    "open": [
+      "What are the values of the non-numerical signs?",
+      "What language, if any, is written here?",
+      "Can a proposed reading account for the known administrative tablets, not only a few well-known pieces?"
+    ],
+    "corpus": [
+      {
+        "label": "CDLI: Proto-Elamite period",
+        "url": "https://cdli.earth/periods/5",
+        "note": "Catalog of artifacts, with images and transliterations where available."
+      }
+    ]
+  },
+  {
+    "id": "rongorongo",
+    "name": "Rongorongo",
+    "region": "Easter Island",
+    "date": "c. 1200–1860s CE",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "blurb": "A small set of inscribed wooden objects from Rapa Nui. The oral tradition of reading them was lost.",
+    "known": "The standard catalog, following Thomas Barthel, covers about 26 wooden objects, labeled A–Z: mostly tablets, plus a staff, ornaments, and a few other pieces. One tablet, Keiti (E), was destroyed in a fire and survives only in copies. There is no living tradition of how to read the signs, and no decipherment is agreed. Dates for the script are debated.",
+    "open": [
+      "Do the signs encode a language, and if so, which one?",
+      "In what direction should the texts be read, and how should compound signs be counted?",
+      "Can a proposed reading work across the surviving objects, not only one tablet?"
+    ],
+    "corpus": [
+      {
+        "label": "Rongorongo corpus (Barthel / kohaumotu)",
+        "url": "http://kohaumotu.org/rongorongo_org/corpus/1.html",
+        "note": "Catalog of the inscribed objects, with tracings and transliterations from Barthel’s Corpus Inscriptionum Paschalis Insulae."
+      }
+    ]
+  },
+  {
+    "id": "phaistos-disc",
+    "name": "Phaistos Disc",
+    "region": "Crete",
+    "date": "c. 1850–1300 BCE",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "blurb": "A unique stamped clay disc. There is no second text to test a reading against.",
+    "known": "The disc is a fired clay object in the Heraklion Archaeological Museum (inventory ΑΕ 1358). Both sides carry a spiral of stamped signs. The museum describes 241 signs in 61 groups, with a five-dot mark indicating that the text is to be read from the edge toward the center. It is one of a kind, so there is no second inscription that can confirm a proposed reading. Its exact date is debated.",
+    "open": [
+      "Do the signs encode a language?",
+      "Is a decipherment even testable when the text is unique?",
+      "How should any proposed reading deal with the lack of a comparable corpus?"
+    ],
+    "corpus": [
+      {
+        "label": "Heraklion Archaeological Museum: the Phaistos Disc",
+        "url": "https://www.heraklionmuseum.gr/en/exhibit/the-phaistos-disc/",
+        "note": "Museum page for the object, including the sign count and reading direction given by the museum."
+      }
+    ]
+  },
+  {
+    "id": "voynich-manuscript",
+    "name": "Voynich Manuscript",
+    "region": "Central Europe",
+    "date": "c. 1400s CE",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "blurb": "A fifteenth-century book in an unidentified script and language, now at Yale.",
+    "known": "The manuscript is Beinecke MS 408 at the Beinecke Rare Book & Manuscript Library, Yale University. High-resolution images of every page are available in Yale’s digital library. The script and language have not been identified. Illustrations suggest sections on plants, astronomy, and other subjects, but they do not settle what the text says. Scientific testing of the materials is consistent with a fifteenth-century manuscript. Cryptographic approaches have not produced an accepted reading.",
+    "open": [
+      "Is the text a real language, a cipher, or something else?",
+      "Can a proposed reading cover the whole known manuscript, not only a few pages?",
+      "What, if anything, do the illustrations constrain about the text?"
+    ],
+    "corpus": [
+      {
+        "label": "Yale digital facsimile (Beinecke MS 408)",
+        "url": "https://collections.library.yale.edu/catalog/2002046",
+        "note": "High-resolution images of the entire manuscript, with a viewer and download options."
+      },
+      {
+        "label": "Beinecke Library: about the manuscript",
+        "url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript",
+        "note": "The library’s official description, access policy, and research notes."
+      }
+    ]
+  },
+  {
+    "id": "olmec-hieroglyphs",
+    "name": "Olmec Hieroglyphs",
+    "region": "Mexico",
+    "date": "c. 1000–400 BCE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "blurb": "Early marks from Olmec Mesoamerica. Whether they are a full writing system, and how they relate to later scripts, is still debated.",
+    "known": "The main long text is the Cascajal Block, an incised slab with 62 signs, often cited as the earliest substantial candidate for Olmec writing. It has not been read. Short related or unprovenanced marks also exist, but there is no large agreed corpus. Scholars still debate whether this is a writing system, and whether later Mesoamerican scripts descend from it. This page uses “partially deciphered” for that unsettled, partial picture — not because a full reading exists.",
+    "open": [
+      "Is the Cascajal Block a text in a writing system?",
+      "Do later Mesoamerican scripts descend from these signs?",
+      "Can any proposed reading be tested beyond this one block?"
+    ],
+    "corpus": [
+      {
+        "label": "FAMSI: the Cascajal Block",
+        "url": "https://research.famsi.org/mayawriting/cascajal/index.html",
+        "note": "Photographs, drawings, and a sign list for the block."
+      }
+    ]
+  },
+  {
+    "id": "meroitic",
+    "name": "Meroitic",
+    "region": "Sudan",
+    "date": "c. 300 BCE–400 CE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "blurb": "The script can be read phonetically. The language is only partly understood.",
+    "known": "Meroitic was written in two related scripts, cursive and hieroglyphic, in the kingdom of Meroë (Kush). The sound values of the signs were largely established by F. Ll. Griffith in the early twentieth century, so the script itself is readable. The Meroitic language is only partly understood: royal names, some titles, and set phrases can often be followed, but most continuous text still cannot be fully read. The standard inscription corpus is the Répertoire d’Épigraphie Méroïtique (REM).",
+    "open": [
+      "What is the grammar and vocabulary of the Meroitic language?",
+      "Can continuous texts be read, not only names and formulas?",
+      "How should a proposed linguistic reading be tested against the REM corpus?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Meroitic resources",
+        "url": "https://mnamon.sns.it/index.php?id=69&lang=en&page=Risorse",
+        "note": "A scholarly guide to editions, tools, and the REM corpus."
+      },
+      {
+        "label": "Répertoire d’épigraphie méroïtique, vol. I",
+        "url": "https://aibl.fr/publications/repertoire-depigraphie-meroitique-vol-i/",
+        "note": "Publication page for the standard printed corpus of inscriptions."
+      }
+    ]
+  }
+]
