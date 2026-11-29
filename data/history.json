@@ -1,0 +1,750 @@
+[
+  {
+    "id": "palmyrene",
+    "name": "Palmyrene alphabet",
+    "year_start": 1754,
+    "year_end": 1754,
+    "year_or_range": "1754",
+    "decipherer": "Jean-Jacques Barthélemy (John Swinton worked in parallel)",
+    "script_or_text": "Palmyrene Aramaic inscriptions",
+    "language": "Aramaic",
+    "method": "Greek–Palmyrene bilingual inscriptions; known language",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "One of the first ancient scripts deciphered in the modern era, worked out from bilingual Greek–Palmyrene inscriptions.",
+    "sources": [
+      {
+        "label": "Wikipedia: Palmyrene alphabet",
+        "url": "https://en.wikipedia.org/wiki/Palmyrene_alphabet"
+      }
+    ]
+  },
+  {
+    "id": "phoenician",
+    "name": "Phoenician alphabet",
+    "year_start": 1758,
+    "year_end": 1758,
+    "year_or_range": "1758",
+    "decipherer": "Jean-Jacques Barthélemy",
+    "script_or_text": "Phoenician inscriptions",
+    "language": "Phoenician (Semitic)",
+    "method": "Phoenician–Greek bilingual (Cippi of Melqart, Malta); known language family",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Barthélemy read the Phoenician letters using a bilingual dedication from Malta.",
+    "sources": [
+      {
+        "label": "Mnamon: Phoenician",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=23&lang=en"
+      },
+      {
+        "label": "Wikipedia: Cippi of Melqart",
+        "url": "https://en.wikipedia.org/wiki/Cippi_of_Melqart"
+      }
+    ]
+  },
+  {
+    "id": "old-persian",
+    "name": "Old Persian cuneiform",
+    "year_start": 1802,
+    "year_end": 1847,
+    "year_or_range": "1802–1840s",
+    "decipherer": "Georg Friedrich Grotefend (1802); Rasmus Rask, Eugène Burnouf, Christian Lassen, Edward Hincks, Henry Rawlinson",
+    "script_or_text": "Achaemenid royal inscriptions (Persepolis, Behistun)",
+    "language": "Old Persian",
+    "method": "Guessing royal names and titles, then known Iranian languages (Avestan, Sanskrit); the Behistun trilingual",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Grotefend identified the names of Darius, Xerxes, and Hystaspes in 1802; Rask, Burnouf, Lassen, Hincks, and Rawlinson completed the reading, which then opened Elamite and Akkadian.",
+    "sources": [
+      {
+        "label": "Mnamon: Akkadian Cuneiform (decipherment history)",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=39&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "egyptian",
+    "name": "Egyptian hieroglyphs",
+    "year_start": 1822,
+    "year_end": 1824,
+    "year_or_range": "1822–1824",
+    "decipherer": "Jean-François Champollion (building on Thomas Young and others)",
+    "script_or_text": "Egyptian hieroglyphic, hieratic and demotic",
+    "language": "Egyptian",
+    "method": "Rosetta Stone and other bilinguals; royal cartouches; Coptic as a descendant of Egyptian",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Champollion's 1822 Lettre à M. Dacier and 1824 Précis showed that hieroglyphs mix sound signs and word signs, reading them through Coptic.",
+    "sources": [
+      {
+        "label": "Mnamon: Egyptian Hieroglyphics",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=32&lang=en"
+      },
+      {
+        "label": "Wikipedia: Decipherment of ancient Egyptian scripts",
+        "url": "https://en.wikipedia.org/wiki/Decipherment_of_ancient_Egyptian_scripts"
+      }
+    ]
+  },
+  {
+    "id": "brahmi",
+    "name": "Brahmi",
+    "year_start": 1834,
+    "year_end": 1838,
+    "year_or_range": "1834–1838",
+    "decipherer": "James Prinsep (with Christian Lassen and others)",
+    "script_or_text": "Ashokan edicts and other early Indian inscriptions",
+    "language": "Prakrit",
+    "method": "Short donor inscriptions at Sanchi, Greek–Indian bilingual coins, palaeographic comparison with later Indian scripts",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Prinsep read Brahmi by 1837, opening the edicts of Ashoka.",
+    "sources": [
+      {
+        "label": "Wikipedia: Brahmi script",
+        "url": "https://en.wikipedia.org/wiki/Brahmi_script"
+      }
+    ]
+  },
+  {
+    "id": "kharosthi",
+    "name": "Kharosthi",
+    "year_start": 1835,
+    "year_end": 1840,
+    "year_or_range": "1830s",
+    "decipherer": "James Prinsep, Christian Lassen, Edwin Norris and others",
+    "script_or_text": "Gandharan coins and inscriptions",
+    "language": "Gandhari Prakrit",
+    "method": "Greek–Kharosthi bilingual coins of Indo-Greek kings",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Bilingual coin legends gave the values of this right-to-left script of the northwest.",
+    "sources": [
+      {
+        "label": "Wikipedia: Kharosthi",
+        "url": "https://en.wikipedia.org/wiki/Kharosthi"
+      }
+    ]
+  },
+  {
+    "id": "lycian",
+    "name": "Lycian",
+    "year_start": 1840,
+    "year_end": 1900,
+    "year_or_range": "19th century (gradual)",
+    "decipherer": "Several 19th-century scholars; later Emmanuel Laroche (1979 study including the Letoon trilingual)",
+    "script_or_text": "Lycian inscriptions",
+    "language": "Lycian (Anatolian)",
+    "method": "Greek–Lycian bilinguals, especially the Xanthos pillar; later the Letoon trilingual",
+    "status": "accepted",
+    "language_understanding": "partial",
+    "kind": "script",
+    "summary": "The Greek-derived Lycian alphabet was read in the 19th century with the help of bilinguals; Lycian is fairly well understood, while Lycian B (Milyan) is not.",
+    "sources": [
+      {
+        "label": "Mnamon: Lycian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=55&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "old-south-arabian",
+    "name": "Ancient South Arabian",
+    "year_start": 1841,
+    "year_end": 1841,
+    "year_or_range": "1841",
+    "decipherer": "Wilhelm Gesenius and Emil Rödiger",
+    "script_or_text": "Sabaean and related inscriptions",
+    "language": "Old South Arabian (Semitic)",
+    "method": "Comparison with Ethiopic script and known Semitic languages",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Two German scholars independently worked out the alphabet; a few letters were corrected later.",
+    "sources": [
+      {
+        "label": "Mnamon: Ancient South Arabian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=27&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "libyco-berber",
+    "name": "Libyco-Berber (eastern)",
+    "year_start": 1843,
+    "year_end": 1843,
+    "year_or_range": "1840s",
+    "decipherer": "Félicien de Saulcy",
+    "script_or_text": "Eastern Libyco-Berber inscriptions",
+    "language": "Ancient Berber",
+    "method": "Personal names in Punic–Libyan bilingual inscriptions (Dougga); later Latin bilinguals",
+    "status": "partial",
+    "language_understanding": "limited",
+    "kind": "script",
+    "summary": "The eastern variety was read from a bilingual; the western variety and many inscriptions remain unclear.",
+    "sources": [
+      {
+        "label": "Mnamon: Libyco-Berber",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=47&lang=en"
+      }
+    ],
+    "catalog_id": "libyco-berber"
+  },
+  {
+    "id": "elamite-cuneiform",
+    "name": "Achaemenid Elamite cuneiform",
+    "year_start": 1844,
+    "year_end": 1855,
+    "year_or_range": "1844–1855",
+    "decipherer": "Niels Ludvig Westergaard, Edwin Norris",
+    "script_or_text": "Elamite column of Achaemenid trilinguals",
+    "language": "Elamite (isolate)",
+    "method": "Trilingual royal inscriptions with Old Persian",
+    "status": "accepted",
+    "language_understanding": "partial",
+    "kind": "script",
+    "summary": "The Elamite version of the trilinguals was read early, but Elamite has no known relatives and its grammar and vocabulary are still imperfect.",
+    "sources": [
+      {
+        "label": "Mnamon: Elamite",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=38&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "akkadian",
+    "name": "Akkadian cuneiform",
+    "year_start": 1847,
+    "year_end": 1857,
+    "year_or_range": "1840s–1857",
+    "decipherer": "Edward Hincks, Henry Rawlinson, Jules Oppert, William Henry Fox Talbot",
+    "script_or_text": "Babylonian and Assyrian cuneiform",
+    "language": "Akkadian (Semitic)",
+    "method": "Behistun trilingual; Semitic comparison; the 1857 Royal Asiatic Society test in which four scholars translated the same text independently",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "In 1857 four scholars produced matching independent translations of a newly found prism, publicly confirming the decipherment.",
+    "sources": [
+      {
+        "label": "Mnamon: Akkadian Cuneiform",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=39&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "sumerian",
+    "name": "Sumerian identified",
+    "year_start": 1850,
+    "year_end": 1869,
+    "year_or_range": "1850s–1869",
+    "decipherer": "Edward Hincks, Jules Oppert and others",
+    "script_or_text": "Non-Semitic layer of cuneiform",
+    "language": "Sumerian (isolate)",
+    "method": "Internal analysis of cuneiform; bilingual Sumerian–Akkadian lexical texts",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "language",
+    "summary": "Hincks suspected cuneiform was invented for a non-Semitic language; Oppert named it Sumerian in 1869. Understanding grew over decades through bilingual texts.",
+    "sources": [
+      {
+        "label": "Mnamon: Sumerian Cuneiform",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=28&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "cypriot-syllabary",
+    "name": "Cypriot syllabary",
+    "year_start": 1871,
+    "year_end": 1876,
+    "year_or_range": "1871–1870s",
+    "decipherer": "George Smith, Samuel Birch, Johannes Brandis, Moriz Schmidt, Wilhelm Deecke, Justus Siegismund",
+    "script_or_text": "Cypriot syllabic inscriptions",
+    "language": "Arcado-Cypriot Greek (and unreadable Eteocypriot)",
+    "method": "Phoenician–Cypriot bilingual from Idalion; then the Idalion bronze tablet",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Built in small steps by several scholars from a bilingual found at Idalion. The non-Greek Eteocypriot texts remain unreadable as language.",
+    "sources": [
+      {
+        "label": "Mnamon: Cypro-Syllabic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=4&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "old-turkic",
+    "name": "Old Turkic (Orkhon) script",
+    "year_start": 1893,
+    "year_end": 1893,
+    "year_or_range": "1893",
+    "decipherer": "Vilhelm Thomsen (Vasily Radlov in parallel)",
+    "script_or_text": "Orkhon inscriptions, Mongolia",
+    "language": "Old Turkic",
+    "method": "Chinese–Turkic bilingual memorial stelae; known Turkic languages",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Thomsen announced his decipherment in 1893 after identifying the names of gods and rulers.",
+    "sources": [
+      {
+        "label": "Wikipedia: Old Turkic script",
+        "url": "https://en.wikipedia.org/wiki/Old_Turkic_script"
+      }
+    ]
+  },
+  {
+    "id": "meroitic-script",
+    "name": "Meroitic script values",
+    "year_start": 1909,
+    "year_end": 1911,
+    "year_or_range": "1909–1911",
+    "decipherer": "Francis Llewellyn Griffith",
+    "script_or_text": "Meroitic hieroglyphic and cursive",
+    "language": "Meroitic (only partly understood)",
+    "method": "Royal names written in both Egyptian and Meroitic hieroglyphs; established reading direction and sign values",
+    "status": "accepted",
+    "language_understanding": "limited",
+    "kind": "script",
+    "summary": "Griffith made the script readable; the language is still only partly understood, so Meroitic stays on the desk as partial.",
+    "sources": [
+      {
+        "label": "Mnamon: Meroitic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=69&lang=en"
+      }
+    ],
+    "catalog_id": "meroitic"
+  },
+  {
+    "id": "tangut",
+    "name": "Tangut script",
+    "year_start": 1909,
+    "year_end": 1960,
+    "year_or_range": "1900s–1960s",
+    "decipherer": "Aleksei Ivanov, Nikolai Nevsky, Mikhail Sofronov, Evgenij Kychanov, Nishida Tatsuo and others",
+    "script_or_text": "Tangut texts from Khara-Khoto",
+    "language": "Tangut (Sino-Tibetan)",
+    "method": "Tangut–Chinese bilingual glossary (the Pearl in the Palm) and translated Buddhist texts",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Tangut was recovered over decades from bilingual glossaries and known Chinese Buddhist texts.",
+    "sources": [
+      {
+        "label": "Wikipedia: Tangut script",
+        "url": "https://en.wikipedia.org/wiki/Tangut_script"
+      }
+    ]
+  },
+  {
+    "id": "hittite",
+    "name": "Hittite",
+    "year_start": 1915,
+    "year_end": 1917,
+    "year_or_range": "1915–1917",
+    "decipherer": "Bedřich Hrozný",
+    "script_or_text": "Cuneiform tablets from Boğazköy (Hattusa)",
+    "language": "Hittite (Indo-European)",
+    "method": "Cuneiform was already readable; Hrozný recognised Indo-European grammar",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "language",
+    "summary": "Hrozný showed that the language of the Hattusa archives was Indo-European, the oldest attested.",
+    "sources": [
+      {
+        "label": "Mnamon: Cuneiform Hittite",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=16&lang=en"
+      },
+      {
+        "label": "Wikipedia: Hittite language",
+        "url": "https://en.wikipedia.org/wiki/Hittite_language"
+      }
+    ]
+  },
+  {
+    "id": "proto-sinaitic",
+    "name": "Proto-Sinaitic (alphabetic principle)",
+    "year_start": 1916,
+    "year_end": 1916,
+    "year_or_range": "1916",
+    "decipherer": "Alan Gardiner",
+    "script_or_text": "Serabit el-Khadim inscriptions",
+    "language": "Early Canaanite (probable)",
+    "method": "Acrophony from Egyptian hieroglyphs; reading of lbʿlt",
+    "status": "partial",
+    "language_understanding": "limited",
+    "kind": "script",
+    "summary": "Gardiner showed the script is alphabetic; many letters and most texts remain uncertain.",
+    "sources": [
+      {
+        "label": "Mnamon: Proto-Sinaitic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=25&lang=en"
+      }
+    ],
+    "catalog_id": "proto-sinaitic"
+  },
+  {
+    "id": "lydian",
+    "name": "Lydian",
+    "year_start": 1916,
+    "year_end": 1916,
+    "year_or_range": "1916",
+    "decipherer": "Enno Littmann",
+    "script_or_text": "Lydian inscriptions from Sardis",
+    "language": "Lydian (Anatolian)",
+    "method": "Lydian–Aramaic bilingual from Sardis",
+    "status": "accepted",
+    "language_understanding": "partial",
+    "kind": "script",
+    "summary": "The alphabet is read; the language is not yet fully understood because no long bilingual exists.",
+    "sources": [
+      {
+        "label": "Mnamon: Lydian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=18&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "iberian-script",
+    "name": "Northeastern Iberian script",
+    "year_start": 1922,
+    "year_end": 1925,
+    "year_or_range": "1920s",
+    "decipherer": "Manuel Gómez-Moreno",
+    "script_or_text": "Iberian inscriptions and coin legends",
+    "language": "Iberian (unknown)",
+    "method": "Coin legends with known place names; comparison with other Paleohispanic scripts",
+    "status": "accepted",
+    "language_understanding": "limited",
+    "kind": "script",
+    "summary": "The script became readable, but the Iberian language is still not understood.",
+    "sources": [
+      {
+        "label": "Mnamon: Iberian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=13&lang=en"
+      }
+    ],
+    "catalog_id": "iberian"
+  },
+  {
+    "id": "ugaritic",
+    "name": "Ugaritic",
+    "year_start": 1930,
+    "year_end": 1931,
+    "year_or_range": "1930–1931",
+    "decipherer": "Hans Bauer, Édouard Dhorme, Charles Virolleaud (independently)",
+    "script_or_text": "Cuneiform alphabet of Ugarit",
+    "language": "Ugaritic (Semitic)",
+    "method": "Cryptanalysis: assumed Semitic language, short words, word divider; frequency of prefixes and suffixes",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Three scholars cracked it within about a year by assuming a Semitic language, a textbook case of decipherment without a bilingual.",
+    "sources": [
+      {
+        "label": "Mnamon: Ugaritic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=30&lang=en"
+      },
+      {
+        "label": "Wikipedia: Ugaritic alphabet",
+        "url": "https://en.wikipedia.org/wiki/Ugaritic_alphabet"
+      }
+    ]
+  },
+  {
+    "id": "luwian-hieroglyphs",
+    "name": "Anatolian (Luwian) hieroglyphs",
+    "year_start": 1930,
+    "year_end": 1973,
+    "year_or_range": "1930s–1973",
+    "decipherer": "Ignace Gelb, Emil Forrer, Helmuth Bossert, Bedřich Hrozný, Piero Meriggi, Emmanuel Laroche; revised by David Hawkins, Anna Morpurgo Davies and Günter Neumann (1973)",
+    "script_or_text": "Hieroglyphic Luwian inscriptions",
+    "language": "Luwian (Anatolian)",
+    "method": "Royal names, the Phoenician–Luwian bilingual of Karatepe (found 1946), and the 1973 revision of several sign values",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Progress in the 1930s, the Karatepe bilingual, and the 1973 corrections produced the reading used today.",
+    "sources": [
+      {
+        "label": "Mnamon: Hieroglyphic Luwian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=46&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "linear-b",
+    "name": "Linear B",
+    "year_start": 1952,
+    "year_end": 1953,
+    "year_or_range": "1952–1953",
+    "decipherer": "Michael Ventris (with John Chadwick; building on Alice Kober)",
+    "script_or_text": "Mycenaean palace tablets",
+    "language": "Mycenaean Greek",
+    "method": "Internal analysis (grids of sign relationships), Cretan place names, then confirmed by the Pylos tripod tablet",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Ventris announced in 1952 that Linear B writes an early form of Greek; Ventris and Chadwick published the evidence in 1953.",
+    "sources": [
+      {
+        "label": "Mnamon: Linear B",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=20&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "maya",
+    "name": "Maya hieroglyphs",
+    "year_start": 1952,
+    "year_end": 1990,
+    "year_or_range": "1952–1980s",
+    "decipherer": "Yuri Knorozov (phonetics, 1952), Heinrich Berlin (emblem glyphs, 1958), Tatiana Proskouriakoff (historical content, 1960), Linda Schele, Floyd Lounsbury, Peter Mathews, David Stuart and others",
+    "script_or_text": "Classic Maya inscriptions and codices",
+    "language": "Classic Mayan",
+    "method": "Landa's 16th-century 'alphabet' reinterpreted as a syllabary; known Mayan languages; structural analysis of dates and events",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "script",
+    "summary": "Long resisted, the phonetic approach became mainstream from the 1970s; most Classic texts can now be read.",
+    "sources": [
+      {
+        "label": "Wikipedia: Maya script",
+        "url": "https://en.wikipedia.org/wiki/Maya_script"
+      }
+    ]
+  },
+  {
+    "id": "carian",
+    "name": "Carian",
+    "year_start": 1981,
+    "year_end": 1993,
+    "year_or_range": "1981–1993",
+    "decipherer": "John Ray (Egyptian approach, 1981); Ignacio-Javier Adiego and Diether Schürr (definitive, 1993)",
+    "script_or_text": "Carian inscriptions (Egypt and Caria)",
+    "language": "Carian (Anatolian)",
+    "method": "Carian–Egyptian bilinguals and Egyptian renderings of Carian names, instead of assuming Greek letter values",
+    "status": "accepted",
+    "language_understanding": "limited",
+    "kind": "script",
+    "summary": "Once scholars stopped reading Carian letters as Greek ones, the script fell into place; the language is still poorly known.",
+    "sources": [
+      {
+        "label": "Mnamon: Carian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=56&lang=en"
+      }
+    ]
+  },
+  {
+    "id": "isthmian-claim",
+    "name": "Isthmian (Epi-Olmec) claim",
+    "year_start": 1993,
+    "year_end": 1993,
+    "year_or_range": "1993",
+    "decipherer": "John Justeson & Terrence Kaufman",
+    "script_or_text": "La Mojarra Stela 1 and other texts",
+    "language": "Pre-proto-Zoquean (proposed)",
+    "method": "Reconstructed Mixe-Zoquean language, internal analysis",
+    "status": "disputed",
+    "language_understanding": "unknown",
+    "kind": "script",
+    "summary": "Houston and Coe failed to apply it to a new text in 2003; listed as disputed, not cracked.",
+    "sources": [
+      {
+        "label": "Justeson & Kaufman 1993, Science",
+        "url": "https://doi.org/10.1126/science.259.5102.1703"
+      },
+      {
+        "label": "Wikipedia: Isthmian script",
+        "url": "https://en.wikipedia.org/wiki/Isthmian_script"
+      }
+    ],
+    "catalog_id": "isthmian-script"
+  },
+  {
+    "id": "copiale",
+    "name": "Copiale cipher",
+    "year_start": 2011,
+    "year_end": 2011,
+    "year_or_range": "2011",
+    "decipherer": "Kevin Knight, Beáta Megyesi, Christiane Schaefer",
+    "script_or_text": "18th-century secret-society manuscript (cipher)",
+    "language": "German",
+    "method": "Computational cryptanalysis of a homophonic cipher",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "cipher",
+    "summary": "A 105-page enciphered manuscript turned out to be German text of a secret society.",
+    "sources": [
+      {
+        "label": "Knight, Megyesi & Schaefer 2011, ACL Anthology",
+        "url": "https://aclanthology.org/W11-1202/"
+      }
+    ]
+  },
+  {
+    "id": "rohonc-claim",
+    "name": "Rohonc Codex claim",
+    "year_start": 2018,
+    "year_end": 2026,
+    "year_or_range": "2018–2026",
+    "decipherer": "Levente Zoltán Király & Gábor Tokai (later with Benedek Láng & Dóra Bobory)",
+    "script_or_text": "Rohonc Codex",
+    "language": "Code system (language debated)",
+    "method": "Codebreaking of a non-substitution code system",
+    "status": "disputed",
+    "language_understanding": "unknown",
+    "kind": "book",
+    "summary": "Peer-reviewed claim; no independent confirmation found, so it stays listed as a claim.",
+    "sources": [
+      {
+        "label": "Király & Tokai 2018, Cryptologia",
+        "url": "https://doi.org/10.1080/01611194.2018.1449147"
+      },
+      {
+        "label": "Láng et al. 2026, Cryptologia",
+        "url": "https://doi.org/10.1080/01611194.2026.2711207"
+      }
+    ],
+    "catalog_id": "rohonc-codex"
+  },
+  {
+    "id": "zodiac-340",
+    "name": "Zodiac 340 cipher",
+    "year_start": 2020,
+    "year_end": 2020,
+    "year_or_range": "2020",
+    "decipherer": "David Oranchak, Sam Blake, Jarl Van Eycke",
+    "script_or_text": "Zodiac killer's 340-character cipher (1969)",
+    "language": "English",
+    "method": "Computational search of transposition and homophonic substitution; confirmed by the FBI",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "cipher",
+    "summary": "Solved after 51 years; the FBI confirmed the solution in December 2020.",
+    "sources": [
+      {
+        "label": "AP News, Dec 2020",
+        "url": "https://apnews.com/article/san-francisco-media-newspapers-california-belgium-003f44a03e1163cc80c207e55b8ac871"
+      }
+    ]
+  },
+  {
+    "id": "linear-a-fractions",
+    "name": "Linear A fraction signs",
+    "year_start": 2021,
+    "year_end": 2021,
+    "year_or_range": "2021",
+    "decipherer": "Michele Corazza, Silvia Ferrara, Barbara Montecchi, Fabio Tamburini, Miguel Valério",
+    "script_or_text": "Fraction signs in Linear A accounts",
+    "language": "(numerical, not language)",
+    "method": "Computational and statistical analysis of account totals, with typology",
+    "status": "partial",
+    "language_understanding": "unknown",
+    "kind": "numerals",
+    "summary": "Proposed values for most Linear A fraction signs; the language of Linear A remains unread.",
+    "sources": [
+      {
+        "label": "Corazza et al. 2021, Journal of Archaeological Science 125",
+        "url": "https://doi.org/10.1016/j.jas.2020.105214"
+      }
+    ],
+    "catalog_id": "linear-a"
+  },
+  {
+    "id": "linear-elamite-claim",
+    "name": "Linear Elamite claim",
+    "year_start": 2022,
+    "year_end": 2022,
+    "year_or_range": "2022",
+    "decipherer": "François Desset, Kambiz Tabibzadeh, Matthieu Kervran, Gian Pietro Basello, Gianni Marchesi",
+    "script_or_text": "Linear Elamite inscriptions, incl. silver beakers",
+    "language": "Elamite",
+    "method": "Royal names in parallel cuneiform texts; phonetic grid",
+    "status": "disputed",
+    "language_understanding": "partial",
+    "kind": "script",
+    "summary": "Published and taken seriously, but critics question several values, the claim of no logograms, and the link to Proto-Elamite.",
+    "sources": [
+      {
+        "label": "Desset et al. 2022, ZA",
+        "url": "https://doi.org/10.1515/za-2022-0003"
+      }
+    ],
+    "catalog_id": "linear-elamite"
+  },
+  {
+    "id": "mary-stuart",
+    "name": "Mary, Queen of Scots letters",
+    "year_start": 2022,
+    "year_end": 2023,
+    "year_or_range": "2022–2023",
+    "decipherer": "George Lasry, Norbert Biermann, Satoshi Tomokiyo",
+    "script_or_text": "Enciphered letters of 1578–1584 in the French national library",
+    "language": "French",
+    "method": "Computerised cryptanalysis of a homophonic cipher",
+    "status": "accepted",
+    "language_understanding": "good",
+    "kind": "cipher",
+    "summary": "Dozens of lost letters by Mary Stuart were identified and decrypted.",
+    "sources": [
+      {
+        "label": "Lasry, Biermann & Tomokiyo 2023, Cryptologia",
+        "url": "https://doi.org/10.1080/01611194.2022.2160677"
+      }
+    ]
+  },
+  {
+    "id": "kushan-partial",
+    "name": "Unknown Kushan script (partial)",
+    "year_start": 2023,
+    "year_end": 2023,
+    "year_or_range": "2023",
+    "decipherer": "Svenja Bonmann, Jakob Halfmann, Natalie Korobzow, Bobomullo Bobomulloev",
+    "script_or_text": "Almosi Gorge and Dasht-i Nawur inscriptions",
+    "language": "Unknown Middle Iranian language (proposed)",
+    "method": "New bilingual with Bactrian; royal name and title",
+    "status": "partial",
+    "language_understanding": "limited",
+    "kind": "script",
+    "summary": "About 19 sign values proposed; too new to call settled.",
+    "sources": [
+      {
+        "label": "Bonmann et al. 2023",
+        "url": "https://doi.org/10.1111/1467-968X.12269"
+      }
+    ],
+    "catalog_id": "kushan-script"
+  },
+  {
+    "id": "teotihuacan-claim",
+    "name": "Teotihuacan writing claim",
+    "year_start": 2025,
+    "year_end": 2025,
+    "year_or_range": "2025",
+    "decipherer": "Magnus Pharao Hansen & Christophe Helmke",
+    "script_or_text": "Teotihuacan glyphs",
+    "language": "Uto-Aztecan (proposed)",
+    "method": "Rebus readings with a reconstructed proto-language",
+    "status": "disputed",
+    "language_understanding": "unknown",
+    "kind": "script",
+    "summary": "A serious new proposal with mixed commentary; not a decipherment yet.",
+    "sources": [
+      {
+        "label": "Pharao Hansen & Helmke 2025",
+        "url": "https://doi.org/10.1086/737863"
+      }
+    ],
+    "catalog_id": "teotihuacan-writing"
+  }
+]

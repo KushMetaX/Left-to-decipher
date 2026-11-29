@@ -1,6 +1,6 @@
 # Left to Decipher
 
-A public desk for undeciphered texts: a catalog of what is known, and a record of attempts to read them. A submission becomes a *candidate* only if it fills the checklist on the attempt form. This site never marks a text as solved.
+A public desk for undeciphered and partly read texts, plus debated sign systems: a catalog of what is known, and a record of attempts to read them. A submission becomes a *candidate* only if it fills the checklist on the attempt form. This site never marks a text as solved.
 
 Repository: [KushMetaX/Left-to-decipher](https://github.com/KushMetaX/Left-to-decipher)
 
@@ -20,4 +20,6 @@ Published attempts, including dead ends, stay visible so people and their agents
 
 ## Catalog
 
-Linear A, Indus Script, Proto-Elamite, Rongorongo, the Phaistos Disc, the Voynich Manuscript, Olmec hieroglyphs, and Meroitic.
+The catalog lives in `data/texts.json`. The homepage number and chart are computed from that file and from `data/history.json` when the page loads. A text is `undeciphered`, `partial`, or `debated` (marks that may not be writing). Debated entries are shown beside the unread count and are not added to it. There is no solved status.
+
+`#/history` lists decipherments scholars accept, and marks partial results and disputed claims, with sources. Historical ciphers stay off that list and off the chart unless the reader turns them on.

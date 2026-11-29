@@ -146,16 +146,24 @@
     "name": "Olmec Hieroglyphs",
     "region": "Mexico",
     "date": "c. 1000–400 BCE",
-    "status": "partial",
-    "status_label": "Partially deciphered",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
     "blurb": "Early marks from Olmec Mesoamerica. Whether they are a full writing system, and how they relate to later scripts, is still debated.",
-    "known": "The main long text is the Cascajal Block, an incised slab with 62 signs, often cited as the earliest substantial candidate for Olmec writing. It has not been read. Short related or unprovenanced marks also exist, but there is no large agreed corpus. Scholars still debate whether this is a writing system, and whether later Mesoamerican scripts descend from it. This page uses “partially deciphered” for that unsettled, partial picture — not because a full reading exists.",
+    "known": "The main long text is the Cascajal Block, an incised slab with 62 signs, often cited as the earliest substantial candidate for Olmec writing. It has not been read. Short related or unprovenanced marks also exist, but there is no large agreed corpus. Scholars still debate whether this is a writing system, and whether later Mesoamerican scripts descend from it. Because there is no reading and its status as writing is disputed, this page lists it as debated.",
     "open": [
       "Is the Cascajal Block a text in a writing system?",
       "Do later Mesoamerican scripts descend from these signs?",
       "Can any proposed reading be tested beyond this one block?"
     ],
     "corpus": [
+      {
+        "label": "FAMSI: the Cascajal Block",
+        "url": "https://research.famsi.org/mayawriting/cascajal/index.html",
+        "note": "Photographs, drawings, and a sign list for the block."
+      }
+    ],
+    "kind": "sign system",
+    "sources": [
       {
         "label": "FAMSI: the Cascajal Block",
         "url": "https://research.famsi.org/mayawriting/cascajal/index.html",
@@ -187,6 +195,1147 @@
         "label": "Répertoire d’épigraphie méroïtique, vol. I",
         "url": "https://aibl.fr/publications/repertoire-depigraphie-meroitique-vol-i/",
         "note": "Publication page for the standard printed corpus of inscriptions."
+      }
+    ]
+  },
+  {
+    "id": "cretan-hieroglyphic",
+    "name": "Cretan Hieroglyphic",
+    "region": "Crete and Aegean islands",
+    "date": "c. 1900–1600 BCE (Mnamon: 18th–17th c. BCE)",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "script",
+    "blurb": "The older of the two Minoan scripts, mostly on seals. It is still unread.",
+    "known": "Cretan Hieroglyphic is a Minoan writing system found on Crete and occasionally on other Aegean islands (Kythira, Samothrace), in use in the period of the First Palaces and overlapping with Linear A. Mnamon counts just over 360 inscriptions, many of them on seals and sealings, so most texts are very short. Because it is not deciphered, signs are given numbers rather than sound values. Its relationship to Linear A is close but not fully worked out, and recent work debates which seal signs are writing at all.",
+    "open": [
+      "Which signs on seals are writing and which are decoration?",
+      "How closely does it relate to Linear A, sign by sign?",
+      "Can the short seal texts be segmented into words?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Cretan Hieroglyphic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=35&lang=en",
+        "note": "Scholarly guide with corpus notes and online resources; the standard print corpus is CHIC (Olivier & Godart 1996)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Cretan Hieroglyphic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=35&lang=en",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "cypro-minoan",
+    "name": "Cypro-Minoan",
+    "region": "Cyprus / Ugarit (Syria)",
+    "date": "c. 1550–1050 BCE",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "script",
+    "blurb": "Late Bronze Age scripts of Cyprus, related to Linear A. Little more than two hundred mostly short texts.",
+    "known": "Cypro-Minoan is the name, coined by Arthur Evans in 1909, for a group of related scripts used mainly on Late Bronze Age Cyprus and at Ugarit. Mnamon describes a corpus of little more than two hundred documents, most very short, on clay balls, cylinders, tablets, and metal objects; scholars divide it into CM 0, CM 1, CM 2, and CM 3, though that division is itself debated. There is no bilingual, and the language or languages are unknown. It is thought to stand between Linear A and the later Cypriot syllabary, which can be read.",
+    "open": [
+      "Is Cypro-Minoan one script or several?",
+      "What language or languages does it record?",
+      "Can values borrowed from the later Cypriot syllabary be tested without circularity?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Cypro-Minoan",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=34&lang=en",
+        "note": "Guide by Anna Cannavò; the main corpus is J.-P. Olivier, HoChyMin (2007)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Cypro-Minoan",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=34&lang=en",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Cypro-Minoan script",
+        "url": "https://en.wikipedia.org/wiki/Cypro-Minoan_syllabary",
+        "note": "Gives about 250 inscribed objects."
+      }
+    ]
+  },
+  {
+    "id": "byblos-syllabary",
+    "name": "Byblos Pseudo-hieroglyphic Script",
+    "region": "Lebanon",
+    "date": "2nd millennium BCE (often 18th–15th c. BCE; debated)",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "script",
+    "blurb": "Fourteen inscriptions from Byblos on bronze and stone, in a script with about 114 signs.",
+    "known": "Excavations at Byblos between 1928 and 1932 turned up a small group of texts in an unknown linear script, published in full by Maurice Dunand in 1945 (Byblia Grammata), with a few more stone fragments added in 1978. The corpus is about fourteen inscriptions (labelled a–n): bronze tablets, bronze spatulae, and stone stelae fragments. Dunand counted 114 signs, a number that suggests a syllabary, though some may be variants. Mnamon treats the script as still undeciphered, since no proposed decipherment has won general agreement.",
+    "open": [
+      "Is it a syllabary, and how many distinct signs does it really have?",
+      "What language does it record?",
+      "Can any reading work on both bronze tablets, not only one?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Byblos (Pseudo-hieroglyphic)",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=3&lang=en",
+        "note": "Corpus list (a–n), sign inventory, dating, and survey of decipherment attempts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Byblos (Pseudo-hieroglyphic)",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=3&lang=en",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "rohonc-codex",
+    "name": "Rohonc Codex",
+    "region": "Hungary (named for Rohonc, now Rechnitz, Austria)",
+    "date": "16th century (Italian paper; a 2026 study argues it existed by 1571)",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "book",
+    "blurb": "A 448-page illustrated manuscript in an unknown script, held in Budapest.",
+    "known": "The Rohonc Codex is manuscript K 114 in the Library of the Hungarian Academy of Sciences, given with the Batthyány collection in 1838. It has 224 small paper leaves (448 pages), nine to fourteen lines per page, and about 87 illustrations, many with Christian themes. A Northern Italian watermark points to 16th-century paper, though when the text was written has been debated, and many Hungarian scholars long suspected a later hoax. Levente Zoltán Király and Gábor Tokai have published a code-based decipherment in Cryptologia (2018), and a 2026 paper with Benedek Láng and Dóra Bobory reports four newly found pages in the same script attached to a dated 1571 letter, which would rule out a 19th-century hoax. That reading has not yet been independently confirmed, so this page keeps the codex as undeciphered and lists the claim.",
+    "open": [
+      "Is the script a cipher, a code, an invented writing system, or a hoax?",
+      "Does the Király–Tokai reading hold when tested independently on pages they have not published?",
+      "Who made it, and when?"
+    ],
+    "corpus": [
+      {
+        "label": "Hamburg CSMC: Manuscript of the Month 39 (Rohonc Codex)",
+        "url": "https://www.csmc.uni-hamburg.de/publications/aom/mom/39-en.html",
+        "note": "Description of K 114, materials, and research questions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hamburg CSMC: Rohonc Codex",
+        "url": "https://www.csmc.uni-hamburg.de/publications/aom/mom/39-en.html",
+        "note": ""
+      },
+      {
+        "label": "Király & Tokai 2018, Cryptologia",
+        "url": "https://doi.org/10.1080/01611194.2018.1449147",
+        "note": ""
+      },
+      {
+        "label": "Cryptologia 2026: New evidence on the Rohonc Codex",
+        "url": "https://doi.org/10.1080/01611194.2026.2711207",
+        "note": ""
+      }
+    ],
+    "claims": [
+      {
+        "year": "2018–2026",
+        "who": "Levente Zoltán Király & Gábor Tokai (2018); Benedek Láng, Dóra Bobory, Király & Tokai (2026)",
+        "claim": "The text is a code system (not a simple cipher) and much of it can be read; interlinear translations published.",
+        "assessment": "unconfirmed",
+        "note": "Peer-reviewed in Cryptologia, but no independent confirmation found."
+      }
+    ]
+  },
+  {
+    "id": "issyk-inscription",
+    "name": "Issyk Inscription",
+    "region": "Kazakhstan",
+    "date": "c. 4th–3rd century BCE (date debated)",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "inscription",
+    "blurb": "A short inscription on a silver bowl from a Saka burial mound.",
+    "known": "The inscription was found in 1969 on a silver bowl in the Issyk kurgan near Almaty, the burial that also held the 'Golden Man'. It is a single short text. It has been linked to the 'unknown Kushan script', which since 2023 has a proposed partial decipherment, but whether the Issyk text uses the same script and language is not settled.",
+    "open": [
+      "Is it written in the same script as the unknown Kushan inscriptions?",
+      "Can the 2023 Kushan sign values be applied without forcing a reading?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Issyk inscription",
+        "url": "https://en.wikipedia.org/wiki/Issyk_inscription",
+        "note": "Encyclopedic overview; no open image corpus found."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Issyk inscription",
+        "url": "https://en.wikipedia.org/wiki/Issyk_inscription",
+        "note": ""
+      },
+      {
+        "label": "Bonmann et al. 2023 (context for the Kushan script)",
+        "url": "https://doi.org/10.1111/1467-968X.12269",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "ba-shu-scripts",
+    "name": "Ba–Shu Scripts",
+    "region": "Sichuan, China",
+    "date": "5th–4th century BCE",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "script",
+    "blurb": "Signs on bronzes and seals from the ancient states of Ba and Shu. Too few texts to read.",
+    "known": "The Ba–Shu scripts are signs found on bronze weapons, vessels, and seals from the Sichuan Basin. They are usually divided into more than one system. The known inscriptions are short and few, and the language they record has not been identified, so they remain undeciphered.",
+    "open": [
+      "How many distinct sign systems are there?",
+      "Are the seal signs writing or emblems?",
+      "What language did Ba and Shu speak?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Ba–Shu scripts",
+        "url": "https://en.wikipedia.org/wiki/Ba–Shu_scripts",
+        "note": "Overview with references to Chinese-language studies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Ba–Shu scripts",
+        "url": "https://en.wikipedia.org/wiki/Ba–Shu_scripts",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "singapore-stone",
+    "name": "Singapore Stone",
+    "region": "Singapore",
+    "date": "c. 10th–14th century CE (estimated)",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "inscription",
+    "blurb": "A fragment of a large inscribed slab that stood at the mouth of the Singapore River until 1843.",
+    "known": "The original slab was blown up in 1843 to widen the river mouth; a fragment survives at the National Museum of Singapore. Its worn script has been compared to Old Javanese (Kawi) and other Southeast Asian scripts, and Old Javanese, Sanskrit, or Tamil have been proposed as the language, but no reading is accepted.",
+    "open": [
+      "Which script family is it, Kawi or something else?",
+      "Can surviving 19th-century drawings help recover lost text?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Singapore Stone",
+        "url": "https://en.wikipedia.org/wiki/Singapore_Stone",
+        "note": "Overview; the fragment is in the National Museum of Singapore."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Singapore Stone",
+        "url": "https://en.wikipedia.org/wiki/Singapore_Stone",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "shankhalipi",
+    "name": "Shankhalipi (Shell Script)",
+    "region": "India and Indonesia",
+    "date": "c. 4th–8th century CE (commonly cited; uncertain)",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "script",
+    "blurb": "Ornate spiral 'shell' characters on cave walls and pillars, probably derived from Brahmi.",
+    "known": "Shankhalipi ('conch script') is the name scholars use for ornate, spiral characters carved at many Indian sites, and reported in Java and Borneo. They are usually thought to be decorative forms of Brahmi-derived letters, often names or signatures, but a reading has not been agreed.",
+    "open": [
+      "Are these decorative forms of known Brahmi letters?",
+      "Do the inscriptions record names, invocations, or something else?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Shankhalipi",
+        "url": "https://en.wikipedia.org/wiki/Shankhalipi",
+        "note": "Overview; a scholarly corpus has not been published online."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Shankhalipi",
+        "url": "https://en.wikipedia.org/wiki/Shankhalipi",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "isthmian-script",
+    "name": "Isthmian (Epi-Olmec) Script",
+    "region": "Veracruz and the Isthmus of Tehuantepec, Mexico",
+    "date": "c. 500 BCE–500 CE (debated)",
+    "status": "undeciphered",
+    "status_label": "Undeciphered",
+    "kind": "script",
+    "blurb": "A Mesoamerican script known from a handful of objects. A 1993 decipherment is still disputed.",
+    "known": "The longest text is La Mojarra Stela 1, found in 1986, with Long Count dates; the Tuxtla Statuette (Smithsonian) is another key text. The corpus is small: on the order of a dozen to twenty inscribed objects, depending on what is counted. The calendar dates can be read. In 1993 John Justeson and Terrence Kaufman published a decipherment as an early Zoquean language in Science. Stephen Houston and Michael Coe applied those values to a newly known text in 2003 and could not get a reading, and later surveys treat the decipherment as unproven.",
+    "open": [
+      "Does the Justeson–Kaufman reading survive a fresh, independent text?",
+      "Is the corpus large enough to allow a unique decipherment at all?",
+      "How is it related to Olmec and Maya writing?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Isthmian script",
+        "url": "https://en.wikipedia.org/wiki/Isthmian_script",
+        "note": "Overview of the corpus and the dispute."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Justeson & Kaufman 1993, Science 259",
+        "url": "https://doi.org/10.1126/science.259.5102.1703",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Isthmian script",
+        "url": "https://en.wikipedia.org/wiki/Isthmian_script",
+        "note": "Summarises Houston & Coe 2003 (Mexicon 25) and Vonk 2020."
+      }
+    ],
+    "claims": [
+      {
+        "year": "1993",
+        "who": "John Justeson & Terrence Kaufman",
+        "claim": "Pre-proto-Zoquean language; La Mojarra Stela 1 records a ruler's reign.",
+        "assessment": "disputed",
+        "note": "Houston & Coe 2003 failed to apply it to the Teotihuacan-style mask; Robinson 2008 calls it 'decidedly unproven'."
+      }
+    ]
+  },
+  {
+    "id": "proto-cuneiform",
+    "name": "Proto-Cuneiform",
+    "region": "Iraq (Uruk and other sites)",
+    "date": "c. 3350–3000 BCE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "The earliest Mesopotamian administrative tablets. Numbers and many signs are understood; the language is debated.",
+    "known": "Proto-cuneiform is the earliest stage of Mesopotamian writing, known from thousands of accounting tablets from Uruk (CDLI periods Uruk IV and Uruk III) and other sites. Its numerical systems and many commodity and title signs can be followed, partly by tracing them into later cuneiform. Whether the system records language at all, and if so whether that language is Sumerian, is still debated. It is a good example of a record that is useful as data even though it cannot be read as running text.",
+    "open": [
+      "Does proto-cuneiform write Sumerian, or any language?",
+      "How many sign meanings can be fixed from later cuneiform without circularity?"
+    ],
+    "corpus": [
+      {
+        "label": "CDLI: Uruk IV period",
+        "url": "https://cdli.earth/periods/3",
+        "note": "Catalog with images and transliterations."
+      },
+      {
+        "label": "CDLI: Uruk III period",
+        "url": "https://cdli.earth/periods/4",
+        "note": ""
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDLI period pages",
+        "url": "https://cdli.earth/periods/4",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Proto-cuneiform",
+        "url": "https://en.wikipedia.org/wiki/Proto-cuneiform",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "linear-elamite",
+    "name": "Linear Elamite",
+    "region": "Iran (Susa, Fars, Kerman)",
+    "date": "c. 2300–1880 BCE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "A Bronze Age script from Iran. A 2022 decipherment as Elamite is published but still contested.",
+    "known": "Linear Elamite was found at Susa from 1903 on and is known from a small corpus of inscribed objects, including stone monuments and a set of eight silver beakers published in 2018. In 2022 François Desset, Kambiz Tabibzadeh, Matthieu Kervran, Gian Pietro Basello, and Gianni Marchesi published a decipherment as the Elamite language, read as a phonographic script, in Zeitschrift für Assyriologie. Royal names and many sign values have support, but some scholars question whether all values are secure, whether the system is purely phonetic, and its claimed descent from Proto-Elamite. This page lists it as partially deciphered and the full claim as contested.",
+    "open": [
+      "Are the remaining sign values secure, and are there logograms?",
+      "Do independent scholars reproduce the readings on texts the decipherers did not use?",
+      "Is Linear Elamite descended from Proto-Elamite?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Linear Elamite",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=67&lang=en",
+        "note": "Pre-2022 guide; describes the script as undeciphered, with 254/256 signs (older count)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Desset et al. 2022, ZA 112",
+        "url": "https://doi.org/10.1515/za-2022-0003",
+        "note": ""
+      },
+      {
+        "label": "Mnamon: Linear Elamite",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=67&lang=en",
+        "note": ""
+      },
+      {
+        "label": "Dahl (Oxford) critique, ORA",
+        "url": "https://ora.ox.ac.uk/objects/uuid:51adb1c2-61de-438c-9b29-125addf3d2a1",
+        "note": ""
+      }
+    ],
+    "claims": [
+      {
+        "year": "2022",
+        "who": "François Desset, Kambiz Tabibzadeh, Matthieu Kervran, Gian Pietro Basello, Gianni Marchesi",
+        "claim": "Linear Elamite is a phonographic alpha-syllabary recording Elamite; 72 of 77 hypothesised signs identified.",
+        "assessment": "contested",
+        "note": "Criticised by Jacob Dahl (2023) and Michael Mäder (partly logographic). Too recent and disputed to treat as settled."
+      }
+    ]
+  },
+  {
+    "id": "kushan-script",
+    "name": "Unknown Kushan Script",
+    "region": "Afghanistan, Tajikistan, Uzbekistan, Kazakhstan",
+    "date": "c. 2nd century BCE–3rd century CE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "Several dozen Central Asian inscriptions. A 2023 study proposed sound values for about 19 signs.",
+    "known": "Several dozen inscriptions in this script are known from a wide area of Central Asia; the longest is part of the Dasht-i Nawur trilingual in Afghanistan. In 2023 Svenja Bonmann, Jakob Halfmann, Natalie Korobzow, and Bobomullo Bobomulloev used a new bilingual from the Almosi Gorge, Tajikistan, to read the name of the Kushan king Vema Takhtu and the title 'king of kings'. From that they proposed values for 15 consonant signs and 4 vowel marks, and argued that the language is a previously unknown Middle Iranian language. It is a promising partial decipherment, but recent; the rest of the script is unread.",
+    "open": [
+      "Do the proposed values hold across the rest of the corpus?",
+      "Which Middle Iranian language is this?",
+      "Does the Issyk bowl use the same script?"
+    ],
+    "corpus": [
+      {
+        "label": "Bonmann et al. 2023, Transactions of the Philological Society 121(2)",
+        "url": "https://doi.org/10.1111/1467-968X.12269",
+        "note": "Open-access paper with sign catalogue and corpus discussion."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bonmann et al. 2023",
+        "url": "https://doi.org/10.1111/1467-968X.12269",
+        "note": ""
+      }
+    ],
+    "claims": [
+      {
+        "year": "2023",
+        "who": "Svenja Bonmann, Jakob Halfmann, Natalie Korobzow, Bobomullo Bobomulloev",
+        "claim": "Partial decipherment: ~19 sign values; an unknown Middle Iranian language.",
+        "assessment": "too new to settle",
+        "note": "Peer-reviewed; authors report an independent check on a Socotra inscription. Not yet widely tested."
+      }
+    ]
+  },
+  {
+    "id": "proto-sinaitic",
+    "name": "Proto-Sinaitic and Wadi el-Hol",
+    "region": "Sinai and Egypt",
+    "date": "c. 1900–1500 BCE (debated)",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "The earliest alphabetic inscriptions. A few words can be read; most of the corpus cannot.",
+    "known": "These are short inscriptions from the turquoise mines at Serabit el-Khadim in Sinai, two rock inscriptions at Wadi el-Hol in Egypt, and a few other sites; the corpus is only a few dozen texts. In 1916 Alan Gardiner proposed that the signs were alphabetic, taken from Egyptian hieroglyphs by acrophony, and read the word lbʿlt ('for the Lady'). That basic model is widely accepted, and the script is ancestral to Phoenician and later alphabets, but many letter values and most of the texts remain uncertain.",
+    "open": [
+      "Which letter values are secure?",
+      "Can the Wadi el-Hol texts be read with the same values?",
+      "What language exactly is written: a Canaanite dialect?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Proto-Sinaitic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=25&lang=en",
+        "note": "Discovery history, corpus, and decipherment attempts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Proto-Sinaitic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=25&lang=en",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Wadi el-Hol inscriptions",
+        "url": "https://en.wikipedia.org/wiki/Wadi_el-Hol_inscriptions",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "etruscan",
+    "name": "Etruscan",
+    "region": "Italy",
+    "date": "c. 700 BCE–50 CE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "language",
+    "blurb": "Readable letters, a partly understood language. About 13,000 inscriptions, very few long.",
+    "known": "Etruscan was written in an alphabet adapted from Greek, so it can be read aloud without difficulty. The language, however, is not related to known Indo-European languages, apart from Raetic and Lemnian. Most of the roughly 13,000 inscriptions are short funerary or votive texts, and the few long ones, such as the linen book of Zagreb, are only partly understood. Vocabulary comes from context, glosses, and a few bilinguals, such as the Pyrgi tablets.",
+    "open": [
+      "What do the long ritual texts say?",
+      "How much more vocabulary can be fixed from bilinguals and context?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Etruscan",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=10&lang=en",
+        "note": "Scholarly guide to Etruscan writing and online corpora."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Etruscan",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=10&lang=en",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Etruscan language",
+        "url": "https://en.wikipedia.org/wiki/Etruscan_language",
+        "note": "Inscription count."
+      }
+    ]
+  },
+  {
+    "id": "iberian",
+    "name": "Iberian (Northeastern Iberian script)",
+    "region": "Eastern Spain and southern France",
+    "date": "c. 5th–1st century BCE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "language",
+    "blurb": "The script has been readable since the 1920s, but the Iberian language is still not understood.",
+    "known": "Manuel Gómez-Moreno worked out the values of the Northeastern Iberian script in the 1920s, so the texts can be transcribed. The Iberian language is not related to any known language, and apart from names, some words, and some endings, the content of the inscriptions on lead sheets, pottery, and coins is not understood.",
+    "open": [
+      "What do the longer lead-sheet texts say?",
+      "Is Iberian related to Basque (Aquitanian)? The idea is unproven."
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Iberian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=13&lang=en",
+        "note": "Guide to the script and online resources, including the Hesperia database."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Iberian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=13&lang=en",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "southwest-paleohispanic",
+    "name": "Southwest Paleohispanic (Tartessian) Script",
+    "region": "Southern Portugal and southwest Spain",
+    "date": "c. 7th–5th century BCE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "About 95 stelae in the oldest Paleohispanic script. Most signs can be read; the language is unknown.",
+    "known": "The Southwest script, the oldest of the Paleohispanic scripts, is known from about 95 inscriptions, mainly stone stelae from southern Portugal; the longest has 82 readable signs. Most sign values are approximately known from related scripts, so the texts can be partly transcribed, but the language (often called Tartessian) is not understood. John Koch's proposal that it is Celtic is disputed.",
+    "open": [
+      "What language is it, and is it Celtic?",
+      "Which sign values are still doubtful?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Southwest Paleohispanic script",
+        "url": "https://en.wikipedia.org/wiki/Southwest_Paleohispanic_script",
+        "note": "Overview with references to Untermann's MLH IV and later corpora."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Tartessian language",
+        "url": "https://en.wikipedia.org/wiki/Tartessian_language",
+        "note": "Inscription count."
+      }
+    ],
+    "claims": [
+      {
+        "year": "2009 onward",
+        "who": "John T. Koch",
+        "claim": "Tartessian is a Celtic language.",
+        "assessment": "disputed",
+        "note": "Not broadly accepted."
+      }
+    ]
+  },
+  {
+    "id": "sidetic",
+    "name": "Sidetic",
+    "region": "Side, Pamphylia (Turkey)",
+    "date": "c. 5th–2nd century BCE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "language",
+    "blurb": "A local Anatolian script of Side, known from coins and a handful of inscriptions, including two bilinguals.",
+    "known": "Sidetic is known from coin legends and a few inscriptions, including two Greek–Sidetic bilinguals. Several letters and some words have been worked out from those bilinguals and names, and the language is thought to belong to the Anatolian branch of Indo-European. With so little text, much of the script and almost all the language remain unclear.",
+    "open": [
+      "Which letter values are still uncertain?",
+      "Where does Sidetic fit among the Anatolian languages?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Sidetic language",
+        "url": "https://en.wikipedia.org/wiki/Sidetic_language",
+        "note": "Overview; no open corpus located."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Sidetic language",
+        "url": "https://en.wikipedia.org/wiki/Sidetic_language",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "lemnian",
+    "name": "Lemnian",
+    "region": "Lemnos, Greece",
+    "date": "6th century BCE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "language",
+    "blurb": "A language related to Etruscan, known mainly from one funerary stele.",
+    "known": "Lemnian is known mainly from the Lemnos stele, found in 1885 near Kaminia, plus pottery fragments and a newer inscription reported from Hephaistia. It is written in a Greek-derived alphabet and is close to Etruscan, which allows some words and forms to be compared, but the texts cannot be fully translated.",
+    "open": [
+      "What does the Lemnos stele say in full?",
+      "How did an Etruscan-related language come to be on Lemnos?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Lemnian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=54&lang=en",
+        "note": "Guide to the stele and related finds."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Lemnian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=54&lang=en",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Lemnian language",
+        "url": "https://en.wikipedia.org/wiki/Lemnian_language",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "elymian",
+    "name": "Elymian",
+    "region": "Western Sicily",
+    "date": "c. 6th–4th century BCE (approx.)",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "language",
+    "blurb": "Short inscriptions on pottery and coins in a Greek alphabet. The language is barely known.",
+    "known": "Elymian was spoken at Segesta, Eryx, and other sites in western Sicily. Mnamon reports a first catalogue of 328 documents on 323 vases, plus later finds and coin legends; almost all are very short, often names or a few letters. The alphabet is Greek, so texts can be read aloud, but only some endings and possible grammatical forms have been identified.",
+    "open": [
+      "Is Elymian Indo-European, and if so, of what branch?",
+      "Do the recurring endings mark grammar or names?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Elymian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=49&lang=en",
+        "note": "Detailed guide with corpus history."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Elymian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=49&lang=en",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "eteocypriot",
+    "name": "Eteocypriot",
+    "region": "Cyprus (Amathus and elsewhere)",
+    "date": "1st millennium BCE (approx.)",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "language",
+    "blurb": "Readable in the Cypriot syllabary, but in a language no one understands.",
+    "known": "Some inscriptions written in the Cypriot syllabary are not Greek. They are conventionally called Eteocypriot ('true Cypriot'), and include a bilingual with Greek from Amathus. Mnamon notes that these inscriptions are readable but still undeciphered: the signs can be sounded out, but the language is not understood.",
+    "open": [
+      "What language is Eteocypriot related to, if any?",
+      "Can the Amathus bilingual fix more vocabulary?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Cypro-Syllabic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=4&lang=en",
+        "note": "Covers the Greek and Eteocypriot use of the syllabary."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Cypro-Syllabic",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=4&lang=en",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "milyan-lycian-b",
+    "name": "Milyan (Lycian B)",
+    "region": "Lycia (Turkey)",
+    "date": "c. 5th–4th century BCE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "language",
+    "blurb": "A second Lycian language on the Xanthos pillar. The script is readable; the language is mostly not.",
+    "known": "The inscribed pillar at Xanthos carries a long Lycian text, a Greek epigram, and a section in a different language, Lycian B or Milyan. Milyan uses the Lycian alphabet and is related to Lycian, but Mnamon describes it as not yet deciphered: with very few texts, most of the content is not understood.",
+    "open": [
+      "How much of the Xanthos Milyan text can be translated?",
+      "How does Milyan differ from Lycian A?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Lycian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=55&lang=en",
+        "note": "Includes the Xanthos stele and Lycian B."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Lycian",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=55&lang=en",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "khitan-small-script",
+    "name": "Khitan Small Script",
+    "region": "Northern China and Mongolia",
+    "date": "10th–12th century CE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "One of two scripts of the Liao Empire. Many signs have values, but the language is only partly understood.",
+    "known": "The Khitan small script was used by the Khitan people of the Liao dynasty, mainly on epitaphs and monuments. It combines phonetic and semantic elements. Work since the 1970s, including Daniel Kane's 2009 survey, has assigned values to many characters and recovered some vocabulary and grammar, but many characters are still unknown and long texts cannot be fully read. Some recently published manuscripts are of disputed authenticity.",
+    "open": [
+      "Which remaining characters can be assigned values?",
+      "How is Khitan related to the Mongolic languages?"
+    ],
+    "corpus": [
+      {
+        "label": "Kane, The Kitan Language and Script (Brill, 2009)",
+        "url": "https://brill.com/display/title/15288",
+        "note": "Standard English-language survey."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kane 2009 (Brill)",
+        "url": "https://brill.com/display/title/15288",
+        "note": ""
+      },
+      {
+        "label": "Unicode proposal N4725 (sign inventory)",
+        "url": "https://www.unicode.org/wg2/docs/n4725r-khitan-small-script.pdf",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "khitan-large-script",
+    "name": "Khitan Large Script",
+    "region": "Northern China and Mongolia",
+    "date": "10th–12th century CE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "The logographic Khitan script. Less understood than the small script.",
+    "known": "The Khitan large script was created in 920 CE and used alongside the small script. It is mostly logographic, with many characters resembling Chinese ones. Dates, numbers, titles, and some words can be read, but most texts cannot be fully understood.",
+    "open": [
+      "How many characters are phonetic rather than logographic?",
+      "Can bilingual Chinese–Khitan epitaphs extend the readings?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Khitan large script",
+        "url": "https://en.wikipedia.org/wiki/Khitan_large_script",
+        "note": "Overview with references."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kane 2009 (Brill)",
+        "url": "https://brill.com/display/title/15288",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Khitan large script",
+        "url": "https://en.wikipedia.org/wiki/Khitan_large_script",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "zapotec-script",
+    "name": "Zapotec Script",
+    "region": "Oaxaca, Mexico",
+    "date": "c. 500 BCE–800 CE",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "Among the earliest Mesoamerican writing, at Monte Albán. Calendar signs are understood; most text is not read.",
+    "known": "Zapotec inscriptions, especially at Monte Albán, are some of the earliest writing in Mesoamerica. Calendar signs, numbers, and some names and place signs can be interpreted, but the system is not deciphered as a whole and the language behind the earliest texts is not securely reconstructed.",
+    "open": [
+      "How much of the script is phonetic?",
+      "Can early Zapotec language be reconstructed well enough to test readings?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Zapotec script",
+        "url": "https://en.wikipedia.org/wiki/Zapotec_script",
+        "note": "Overview; see also Javier Urcid, Zapotec Hieroglyphic Writing (Dumbarton Oaks, 2001)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Zapotec script",
+        "url": "https://en.wikipedia.org/wiki/Zapotec_script",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "libyco-berber",
+    "name": "Libyco-Berber",
+    "region": "North Africa and Canary Islands",
+    "date": "1st millennium BCE onward (dates vary by region)",
+    "status": "partial",
+    "status_label": "Partially deciphered",
+    "kind": "script",
+    "blurb": "An ancient Berber alphabet. The eastern variety was read from a bilingual; many inscriptions are still unclear.",
+    "known": "Libyco-Berber is a consonantal alphabet used across North Africa. Its eastern variety was read from Punic–Libyan bilinguals at Dougga in the 19th century, but the western variety and the language of many short funerary inscriptions are only partly understood.",
+    "open": [
+      "What are the values of the western variety's signs?",
+      "How close is the language to later Berber?"
+    ],
+    "corpus": [
+      {
+        "label": "Mnamon: Libyco-Berber",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=47&lang=en",
+        "note": "Guide and online resources."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mnamon: Libyco-Berber",
+        "url": "https://mnamon.sns.it/index.php?page=Scrittura&id=47&lang=en",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "vinca-symbols",
+    "name": "Vinča Symbols (incl. Tărtăria tablets)",
+    "region": "Southeastern Europe",
+    "date": "c. 5500–3500 BCE",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "sign system",
+    "blurb": "Neolithic marks on pottery and figurines. Most specialists do not treat them as writing.",
+    "known": "Signs incised on pottery, figurines, and other objects of the Vinča and related cultures have been proposed as an 'Old European' or Danube script. Most are single marks, and most scholars regard them as symbols, ownership marks, or decoration rather than writing that records language. The Tărtăria tablets, found in Romania in 1961, are often cited, but their dating and find context are disputed.",
+    "open": [
+      "Do any sign sequences behave like language rather than symbols?",
+      "What is the secure context and date of the Tărtăria tablets?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Vinča symbols",
+        "url": "https://en.wikipedia.org/wiki/Vinča_symbols",
+        "note": "Overview of the debate."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Vinča symbols",
+        "url": "https://en.wikipedia.org/wiki/Vinča_symbols",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Tărtăria tablets",
+        "url": "https://en.wikipedia.org/wiki/Tărtăria_tablets",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "jiahu-symbols",
+    "name": "Jiahu Symbols",
+    "region": "Henan, China",
+    "date": "c. 6600–6200 BCE",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "sign system",
+    "blurb": "Single signs on tortoise shells and bone from a Neolithic site. Not regarded as writing by their excavators.",
+    "known": "Jiahu, a Peiligang-culture site, yielded a few signs incised on tortoise shells and bone. Li Xueqin and colleagues (2003) raised the question of the earliest writing but concluded they were ritual or symbolic signs that may foreshadow later writing, not writing itself.",
+    "open": [
+      "Is there any continuity with Shang writing thousands of years later?"
+    ],
+    "corpus": [
+      {
+        "label": "Li et al. 2003, Antiquity 77",
+        "url": "https://doi.org/10.1017/S0003598X00061329",
+        "note": "The excavators' assessment."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Li et al. 2003, Antiquity",
+        "url": "https://doi.org/10.1017/S0003598X00061329",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "dawenkou-signs",
+    "name": "Dawenkou Pottery Signs",
+    "region": "Shandong, China",
+    "date": "c. 2800–2500 BCE",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "sign system",
+    "blurb": "Pictorial signs on large jars, sometimes compared with later Chinese characters.",
+    "known": "Signs carved on large jars of the late Dawenkou culture have been compared with later Chinese characters. Qiu Xigui and others treat them as possible precursors or emblems rather than a full writing system; there are no texts long enough to show they record language.",
+    "open": [
+      "Are the signs clan emblems, ritual symbols, or early graphs?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Dawenkou culture",
+        "url": "https://en.wikipedia.org/wiki/Dawenkou_culture",
+        "note": "Overview; see Qiu Xigui, Chinese Writing (2000), p. 33."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Dawenkou culture",
+        "url": "https://en.wikipedia.org/wiki/Dawenkou_culture",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "khipu",
+    "name": "Khipu (Quipu)",
+    "region": "Andes (Peru and neighbours)",
+    "date": "c. 600 CE–colonial period",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "sign system",
+    "blurb": "Knotted cords of the Inca and earlier Andean states. Numbers are read; any narrative content is debated.",
+    "known": "Khipus record numbers in a well-understood decimal knot system, and many held census and tribute data. Whether some also encode words or narratives is debated. In 2018 Manuel Medrano and Gary Urton matched six colonial khipus from the Santa Valley with a Spanish census record, a possible test case, but no khipu has been read as language.",
+    "open": [
+      "Do some khipus encode names or words, not only numbers?",
+      "Can more khipus be paired with colonial documents?"
+    ],
+    "corpus": [
+      {
+        "label": "Open Khipu Repository",
+        "url": "https://github.com/khipulab/open-khipu-repository",
+        "note": "Open database of khipu records (Harvard Khipu Database lineage)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Medrano & Urton 2018, Ethnohistory 65(1)",
+        "url": "https://doi.org/10.1215/00141801-4260638",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Quipu",
+        "url": "https://en.wikipedia.org/wiki/Quipu",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "pictish-symbols",
+    "name": "Pictish Symbols",
+    "region": "Scotland",
+    "date": "c. 6th–9th century CE",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "sign system",
+    "blurb": "Recurring symbols on Pictish stones. A 2010 statistical study argued they are writing; that view is contested.",
+    "known": "About 350 Pictish stones survive, many carved with a recurring set of symbols (crescent and V-rod, double disc, animals). In 2010 Rob Lee, Philip Jonathan, and Pauline Ziman argued from entropy statistics that the symbols behave like writing. The method and conclusion have been criticised, and the symbols have not been read.",
+    "open": [
+      "Do the symbols record names or words?",
+      "Do statistical tests really separate writing from heraldic symbols?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Pictish stone",
+        "url": "https://en.wikipedia.org/wiki/Pictish_stone",
+        "note": "Overview of the stones and symbols."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lee, Jonathan & Ziman 2010, Proc. R. Soc. A 466",
+        "url": "https://doi.org/10.1098/rspa.2010.0041",
+        "note": ""
+      },
+      {
+        "label": "Wikipedia: Pictish stone",
+        "url": "https://en.wikipedia.org/wiki/Pictish_stone",
+        "note": ""
+      }
+    ],
+    "claims": [
+      {
+        "year": "2010",
+        "who": "Rob Lee, Philip Jonathan, Pauline Ziman",
+        "claim": "The symbols are a written language (statistical, not a reading).",
+        "assessment": "contested",
+        "note": "No decipherment proposed."
+      }
+    ]
+  },
+  {
+    "id": "teotihuacan-writing",
+    "name": "Teotihuacan Writing",
+    "region": "Valley of Mexico",
+    "date": "c. 100 BCE–700 CE",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "sign system",
+    "blurb": "Signs in Teotihuacan art. Whether they are writing is debated; a 2025 study proposed a Uto-Aztecan reading.",
+    "known": "Signs embedded in Teotihuacan murals and objects have long been debated as writing or imagery. In 2025 Magnus Pharao Hansen and Christophe Helmke argued in Current Anthropology that they write a Uto-Aztecan language ancestral to Nahuatl, Cora, and Huichol, and offered readings of several glyphs. The published commentaries are mixed. The proposal is too new to treat as a decipherment.",
+    "open": [
+      "Do the signs record language?",
+      "Do the proposed Uto-Aztecan readings hold across many texts?"
+    ],
+    "corpus": [
+      {
+        "label": "Pharao Hansen & Helmke 2025, Current Anthropology 66(5)",
+        "url": "https://doi.org/10.1086/737863",
+        "note": "With published commentaries."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pharao Hansen & Helmke 2025",
+        "url": "https://doi.org/10.1086/737863",
+        "note": ""
+      }
+    ],
+    "claims": [
+      {
+        "year": "2025",
+        "who": "Magnus Pharao Hansen & Christophe Helmke",
+        "claim": "Teotihuacan writing records a Uto-Aztecan (proto-Corachol–Nahua) language.",
+        "assessment": "too new to settle",
+        "note": "Commentaries mixed."
+      }
+    ]
+  },
+  {
+    "id": "megalithic-graffiti",
+    "name": "South Indian Megalithic Graffiti",
+    "region": "South and central India, Sri Lanka",
+    "date": "c. 1000 BCE–300 CE",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "sign system",
+    "blurb": "Marks scratched on Iron Age pottery. Whether they are writing is unresolved.",
+    "known": "Graffiti marks occur on pottery from megalithic burials and settlements. Some researchers link them to the Indus signs; others see potters' or owners' marks. There is no consensus that they are writing.",
+    "open": [
+      "Are they writing, owners' marks, or symbols?",
+      "Is there any link to the Indus script?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Megalithic graffiti symbols",
+        "url": "https://en.wikipedia.org/wiki/Megalithic_graffiti_symbols",
+        "note": "Overview."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Megalithic graffiti symbols",
+        "url": "https://en.wikipedia.org/wiki/Megalithic_graffiti_symbols",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "sitovo-inscription",
+    "name": "Sitovo Inscription",
+    "region": "Bulgaria",
+    "date": "Unknown (proposals range widely)",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "inscription",
+    "blurb": "A rock 'inscription' found in 1928. It may be writing, or it may be natural or modern marks.",
+    "known": "The Sitovo marks, on a rock face in the Rhodope mountains, were found in 1928. Proposed readings (Thracian, Phrygian, early Slavic, and others) conflict, and some scholars think the marks are natural or not writing. Nothing about it is settled.",
+    "open": [
+      "Is it writing at all?",
+      "When were the marks made?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Sitovo inscription",
+        "url": "https://en.wikipedia.org/wiki/Sitovo_inscription",
+        "note": "Overview; sources are thin."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Sitovo inscription",
+        "url": "https://en.wikipedia.org/wiki/Sitovo_inscription",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "dispilio-tablet",
+    "name": "Dispilio Tablet",
+    "region": "Kastoria, Greece",
+    "date": "c. 5300–5100 BCE (single radiocarbon date)",
+    "status": "debated",
+    "status_label": "Debated: may not be writing",
+    "kind": "inscription",
+    "blurb": "A Neolithic wooden board with linear marks. Not shown to be writing.",
+    "known": "The tablet was found in 1993 at the lakeshore settlement of Dispilio. A single radiocarbon date places it around 5300–5100 BCE. Its marks have been compared with Vinča signs, but the full publication is limited and there is no evidence they record language.",
+    "open": [
+      "Are the marks writing or decoration?",
+      "Will full publication allow testing?"
+    ],
+    "corpus": [
+      {
+        "label": "Wikipedia: Dispilio tablet",
+        "url": "https://en.wikipedia.org/wiki/Dispilio_tablet",
+        "note": "Overview with radiocarbon reference."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Dispilio tablet",
+        "url": "https://en.wikipedia.org/wiki/Dispilio_tablet",
+        "note": ""
       }
     ]
   }

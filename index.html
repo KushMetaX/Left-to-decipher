@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Left to Decipher</title>
-  <meta name="description" content="A public desk for undeciphered texts and books: a catalog of what is known, and a record of attempts to read them.">
+  <meta name="description" content="A public desk for undeciphered and partly read texts, and for debated sign systems: a catalog of what is known, and a record of attempts to read them. This site never marks a text as solved.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;1,8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,7 +16,11 @@
   <header class="site">
     <div class="wrap">
       <a class="wordmark" href="#/">Left to Decipher</a>
-      <div class="tagline">A public desk for unread texts</div>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#/" data-nav="catalog">Catalog</a>
+        <a href="#/history" data-nav="history">Cracked so far</a>
+      </nav>
+      <div class="tagline">Undeciphered, partly read, and debated texts</div>
     </div>
   </header>
   <main class="wrap">
@@ -26,7 +30,7 @@
   </main>
   <footer class="site">
     <div class="wrap">
-      <p>A test site. Attempts are a public record. This site never marks a text as solved.</p>
+      <p>A test site for undeciphered and partly read texts, plus debated sign systems. Attempts are a public record. This site never marks a text as solved.</p>
     </div>
   </footer>
   <script src="js/config.js"></script>
